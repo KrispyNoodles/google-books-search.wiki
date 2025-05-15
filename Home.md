@@ -1,4 +1,4 @@
-Setting up page
+Set Up
 
 # yaml file to create the env
 conda env create -f environment.yml

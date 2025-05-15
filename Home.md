@@ -5,4 +5,4 @@ conda env create -f environment.yml
 conda activate google-books-search
 
 # setting for creating the file
-<img width="542" alt="image" src="https://github.com/user-attachments/assets/b4023c9c-01ef-4647-9542-204f3118d659" />
+<img width="542" alt="installation" src="https://github.com/user-attachments/assets/7ae1446c-8422-44c9-80b3-393ba5868556" />

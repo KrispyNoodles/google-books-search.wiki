@@ -77,7 +77,7 @@ const greeting = <h1>Hello, {name}!</h1>;
 Components are independent and reusable bits of code. They are quite similar to JavaScript functions, but work in isolation and return HTML. There are two types of React components, Class Components and Function Components. (Older React code bases uses Class components)
 
 #### Class Component
-When creating a React component, the component's name** MUST start with an upper case letter**. The class component must also include the `extends React.Component` statement which creates an inheritance to React.Component, and gives your newly created component access to React.Component's functions. Lastly, the component requires a render() method, which returns HMTL.
+When creating a React component, the component's name **MUST start with an upper case letter**. The class component must also include the `extends React.Component` statement which creates an inheritance to React.Component, and gives your newly created component access to React.Component's functions. Lastly, the component requires a render() method, which returns HMTL.
 
 The example below is a Class component called `car`
 
@@ -155,5 +155,5 @@ The Garage function is called by React during rendering. Inside Garage, the Car 
 "Who lives in my garage? I am a Mustang!"
 
 ### Introduction to React Events:
-React can perform actions based on user events, such as clicking of a button, a user changing/ modifying any value of the elements and even hovering the mouse over. React events are always written in **camelCase ** syntax:
+React can perform actions based on user events, such as clicking of a button, a user changing/ modifying any value of the elements and even hovering the mouse over. React events are always written in **camelCase syntax**:
 

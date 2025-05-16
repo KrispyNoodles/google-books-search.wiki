@@ -275,5 +275,5 @@ function Garage() {
 }
 ```
 
-This map function maps every car name through the Car function.
+This map function maps every car name through the Car function. Keys allow React to keep track of elements, this allows it to know if an item is updated or removed, only then that item will be re-rendered instead of the entire list. Keys need to be unique and it is possible to use the array index as a key.
 

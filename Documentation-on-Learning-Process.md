@@ -43,6 +43,8 @@ The function takes in one argument, an HTML element. The purpose of the function
 #### `render()` function
 The `render()` method is then called to define the React component that should be rendered.
 
+Below is an example of how they are both used together to render.
+
 ```html
 <!-- index.html -->
 <div id="root"></div>

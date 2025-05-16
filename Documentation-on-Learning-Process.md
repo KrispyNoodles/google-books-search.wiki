@@ -35,7 +35,31 @@ Another strength of React, is that it only changes what needs to be changed. It 
 To use React in production, you need npm (Node Package Manager) which is included with Node.js or Next.js. npms is the default package manager for Node.js and it is used to install libraries/packages such as express (for backend), react (for frontend) and even axios (for making HTTP requests). It helps to manage project dependencies and run scripts such as starting the server or building the project.
 
 ### Introduction to React Render HTML:
-React's goal is in many ways to render HTML in a web page. The difference between rendering and displaying is that rendering dynamically generates and updates what is being shown while displaying only shows the static content of the page.
+React's goal is in many ways to render HTML in a web page. The difference between rendering and displaying is that rendering dynamically generates and updates what is being shown while displaying only shows the static content of the page. The functions used by React to render HTML are `createRoot()` and `render()`.
+
+#### `createRoot()` function
+The function takes in one argument, an HTML element. The purpose of the function is to define the HTML element where a React component should be displayed.
+
+```html
+<!-- index.html -->
+<div id="root"></div>
+```
+
+The DOM element of `<div>` is created with `id="root"`. This element can be accessed from the JavaSript through `document.getElementById('root')`, this allows JavaScript to edit, read, replace what is inside.
+
+```javascript
+// index.js or main.js (React entry point)
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import App from './App'; // Assume App is your main component
+
+const container = document.getElementById('root'); // Retrieving the HTML element
+const root = ReactDOM.createRoot(container); // Create the root
+root.render(<App />); //Render your component inside the root
+```
+
+What is JSX?
+JSX stands for JavaScript XML. It is easier to write ReAct Applications 
 
 What is JSX?
 JSX stands for JavaScript XML. It is easier to write ReAct Applications 

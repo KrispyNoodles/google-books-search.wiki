@@ -60,12 +60,17 @@ import App from './App'; // Assume App is your main component
 
 const container = document.getElementById('root'); // Retrieving the HTML element
 const root = ReactDOM.createRoot(container); // Create the root
-const myelement = (<p>Hello</p>) // Declaring a variable that holds what should be printed
-root.render(myelement ) //Render the variable at the root location declared in the HTML file
+root.render(<p>Hello</p>) //Render the paragraph inside the HTML element targeted by the root.
 ```
 
-What is JSX?
-JSX stands for JavaScript XML. It is easier to write ReAct Applications 
+### Introduction to React JSX:
+JSX stands for JavaScript XML. React makes it easier to write and manage HTML-like content using JSX, a syntax that lets you write HTML structures directly inside JavaScript.
 
-What is JSX?
-JSX stands for JavaScript XML. It is easier to write ReAct Applications 
+This allows use to write HTML-like code (JSX) in the JavaScript Logic. You can use variables, logics, and components inside your "HTML"
+
+```jsx
+const name = "Joey";
+const greeting = <h1>Hello, {name}!</h1>;
+```
+
+ 

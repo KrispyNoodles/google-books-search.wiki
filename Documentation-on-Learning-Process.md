@@ -60,7 +60,7 @@ import App from './App'; // Assume App is your main component
 
 const container = document.getElementById('root'); // Retrieving the HTML element
 const root = ReactDOM.createRoot(container); // Create the root
-const myelement = (<p>Hello</p>) // Declaring what should be printed
+const myelement = (<p>Hello</p>) // Declaring a variable that holds what should be printed
 root.render(myelement ) //Render the variable at the root location declared in the HTML file
 ```
 

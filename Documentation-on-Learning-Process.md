@@ -345,5 +345,24 @@ There are many ways to style React with CSS, the three common ways are: Inline s
 
 #### Inline Styling
 
-To style an element with the inline style attritbue, the value must be a JavaScript object.
+To style an element with the inline style attribute, the value must be a JavaScript object. 
 
+`<h1 style={{color: "red"}}>Hello Style!</h1>` or
+`<h1 style={{backgroundColor: "lightblue"}}>Hello Style!</h1>` or if a style is declared
+
+``` JavaScript
+const Header = () => {
+  const myStyle = {
+    color: "white",
+    backgroundColor: "DodgerBlue",
+    padding: "10px",
+    fontFamily: "Sans-Serif"
+  };
+  return (
+    <>
+      <h1 style={myStyle}>Hello Style!</h1>
+      <p>Add a little style!</p>
+    </>
+  );
+}
+```

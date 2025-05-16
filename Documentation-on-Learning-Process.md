@@ -27,10 +27,12 @@ I guess JavaScript handles the functionality and the backend of a website. When 
 
 It has also the ability to change the value of the src(source) attribute of an image.
 
-Introduction to ReAct.
+### Introduction to ReAct.
 ReAct is a JavaScript library for building user interfaces, single-page applications and allows users to create reusable UI components. React.js also known as ReactJS is a tool used for building components. Instead of adjusting the Document Object Model (DOM) directly, it creates a virtual DOM, where it does all the necessary manipulations before making the changes in the browser DOM.
 
 Another strength of React, is that it only changes what needs to be changed. It finds out what changes have been made and changes only what needs to be changed.
+
+To use React in production, you need npm which is included with Node.js.
 
 
 What is JSX?

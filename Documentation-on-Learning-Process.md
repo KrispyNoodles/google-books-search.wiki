@@ -1,6 +1,6 @@
 The documentation and crash course is based off this website https://www.w3schools.com/react/default.asp
 
-### Introduction to HTML:
+## Introduction to HTML:
 HTML stands for Hyper Text Markup Language, it is the standard markup language for creating Web pages. It is used to describe the structure of a web page and have elements that tell the browser how to display the content such as "this is a heading", "this is a paragraph", "this is a link" somewhat similar to the markdown and latex which are used to format text. (I guess which is why beautiful soup is a special package used to crawl through websites which are formatted in HTML or XML)
 
 <img width="455" alt="image" src="https://github.com/user-attachments/assets/5cb50259-babd-4903-bbaf-8613c5c28096" />
@@ -9,14 +9,14 @@ Below is a visualization of an HTML page structure:
 
 <img width="422" alt="image" src="https://github.com/user-attachments/assets/e8d41f67-43bd-4dcc-aca6-a12ba05e030b" />
 
-### Introduction to CSS:
+## Introduction to CSS:
 CSS stands for Cascading Style Sheets, it describes how HTML elements are to be displayed on screen, paper or in other media. It can control the layout of multiple web pages in once. CSS allows you to adjust the styling of HTML elements like `<body>, <h1>, and <p>`, so you can control the look and feel of the entire webpage in one place.
 
 A HTML file will consist of both the HTML format containing what words are there and how they should be structured and also the CSS which affects the colors and the styles of the text.
 
 <img width="421" alt="image" src="https://github.com/user-attachments/assets/2f3fafff-c5a8-47d4-a64a-b5e3bc450374" />
 
-### Introduction to JavaScript:
+## Introduction to JavaScript:
 JavaScript is the world's most popular programming language and it is used for Web development. It can update and change both HTML and CSS and also calculate, manipulate and validate data.
 
 <img width="428" alt="image" src="https://github.com/user-attachments/assets/6370d2d7-f438-4539-aaa8-7435ff285325" />
@@ -27,13 +27,15 @@ I guess JavaScript handles the functionality and the backend of a website. When 
 
 It has also the ability to change the value of the src(source) attribute of an image.
 
-### Introduction to ReAct.
+## Introduction to ReAct:
 ReAct is a JavaScript library for building user interfaces, single-page applications and allows users to create reusable UI components. React.js also known as ReactJS is a tool used for building components. Instead of adjusting the Document Object Model (DOM) directly, it creates a virtual DOM, where it does all the necessary manipulations before making the changes in the browser DOM.
 
 Another strength of React, is that it only changes what needs to be changed. It finds out what changes have been made and changes only what needs to be changed.
 
 To use React in production, you need npm (Node Package Manager) which is included with Node.js or Next.js. npms is the default package manager for Node.js and it is used to install libraries/packages such as express (for backend), react (for frontend) and even axios (for making HTTP requests). It helps to manage project dependencies and run scripts such as starting the server or building the project.
 
+### Introduction to React Render HTML:
+React's goal is in many ways to render HTML in a web page. The difference between rendering and displaying is that rendering dynamically generates and updates what is being shown while displaying only shows the static content of the page.
 
 What is JSX?
 JSX stands for JavaScript XML. It is easier to write ReAct Applications 

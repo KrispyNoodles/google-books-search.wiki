@@ -34,7 +34,7 @@ Another strength of React, is that it only changes what needs to be changed. It 
 
 To use React in production, you need npm (Node Package Manager) which is included with Node.js or Next.js. npms is the default package manager for Node.js and it is used to install libraries/packages such as express (for backend), react (for frontend) and even axios (for making HTTP requests). It helps to manage project dependencies and run scripts such as starting the server or building the project.
 
-### Introduction to React Render HTML:
+### React Render HTML:
 React's goal is in many ways to render HTML in a web page. The difference between rendering and displaying is that rendering dynamically generates and updates what is being shown while displaying only shows the static content of the page. The functions used by React to render HTML are `createRoot()` and `render()`.
 
 #### `createRoot()` function
@@ -129,7 +129,7 @@ root.render(<Car />);
 
 This line imports the Car function from another JavaScript file so it can be used as a component in this file. It is a good practice to store each component (function or class) in a separate JavaScript file to keep the code organized and modular.
  
-### Introduction to React Props:
+### React Props:
 Props are arguments passed into React components through HTML attributes. `props` stands for properties.
 
 ```javascript
@@ -154,7 +154,7 @@ root.render(<Garage />);
 The Garage function is called by React during rendering. Inside Garage, the Car component is used and passed a brand prop, which is an object containing two properties: name and model. In the Car function, only the model property of brand is used, so the final output displayed is:
 "Who lives in my garage? I am a Mustang!"
 
-### Introduction to React Events:
+### React Events:
 React can perform actions based on user events, such as clicking of a button, a user changing/ modifying any value of the elements and even hovering the mouse over. React events are always written in **camelCase syntax**: for example `onClick` and event handlers are written inside curly braces such as `onClick={shoot}`.
 
 ```javascript

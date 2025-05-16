@@ -1,7 +1,7 @@
 The documentation and crash course is based off this website https://www.w3schools.com/react/default.asp
 
-Introduction to HTML:
-HTML stands for Hyper Text Markup Language, it is the standard markup language for creating Web pages. It is used to describe the structure of a web page and have elements that tell the browser how to display the content such as "this is a heading", "this is a paragraph", "this is a link" somewhat similar to the markdown and latex which are used to format text.
+### Introduction to HTML:
+HTML stands for Hyper Text Markup Language, it is the standard markup language for creating Web pages. It is used to describe the structure of a web page and have elements that tell the browser how to display the content such as "this is a heading", "this is a paragraph", "this is a link" somewhat similar to the markdown and latex which are used to format text. (I guess which is why beautiful soup is a special package used to crawl through websites which are formatted in HTML or XML)
 
 <img width="455" alt="image" src="https://github.com/user-attachments/assets/5cb50259-babd-4903-bbaf-8613c5c28096" />
 

@@ -105,6 +105,27 @@ const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(<Car />);
 ```
 
+Components can be passed as `props`, which stands for properties and they act like function arguments.
 
+```javascript
+function Car(props) {
+  return <h2>I am a {props.color} Car!</h2>;
+}
 
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<Car color="red"/>);
+```
+
+This allows the variable of red to be passed into the car function to be adjusted.
+
+```javascript
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import Car from './Car.js';
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<Car />);
+```
+
+This line imports the Car function from another JavaScript file so it can be used as a component in this file. It is a good practice to store each component (function or class) in a separate JavaScript file to keep the code organized and modular.
  

@@ -289,7 +289,7 @@ function MyForm() {
   const [name, setName] = useState("");
 
   return (
-    // div has to be used to use two different elements (form and p1)
+    // div or an empty <>two elements</> has to be used to use two different elements (form and p1)
     <div>
     <form>
       <label>Enter your name:
@@ -318,7 +318,7 @@ export default function Home() {
 Using `setName(e.target.value)` allows the value typed into the input field to be stored in a state variable (name).
 This value can then be used and displayed immediately within the same function component, such as in a greeting message right below the input.
 
-#### React Router
+### React Router
 
 Create React Router App does not include page routing, therefore React Router is the most popular solution. Within the folder structure, to create an application with multiple page routes, within the `src` folder, there has to be another folder named `pages` with several files:
 
@@ -338,4 +338,12 @@ The index.js will act as an entry point and it's the file that gets run first wh
 
 ![image](https://github.com/user-attachments/assets/ff2bf03f-0831-4d30-affa-2c4b8b698f03)
 
+
+### Styling React Using CSS
+
+There are many ways to style React with CSS, the three common ways are: Inline styling, CSS stylesheets and CSS Modules.
+
+#### Inline Styling
+
+To style an element with the inline style attritbue, the value must be a JavaScript object.
 

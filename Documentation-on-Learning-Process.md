@@ -5,6 +5,10 @@ HTML stands for Hyper Text Markup Language, it is the standard markup language f
 
 <img width="455" alt="image" src="https://github.com/user-attachments/assets/5cb50259-babd-4903-bbaf-8613c5c28096" />
 
+Below is a visualization of an HTML page structure:
+
+<img width="422" alt="image" src="https://github.com/user-attachments/assets/e8d41f67-43bd-4dcc-aca6-a12ba05e030b" />
+
 
 Introduction to ReAct.
 ReAct is a JavaScript library for building user interfaces, single-page applications and allows users to create reusable UI components. React.js also known as ReactJS is a tool used for building components. Instead of adjusting the Document Object Model (DOM) directly, it creates a virtual DOM, where it does all the necessary manipulations before making the changes in the browser DOM.

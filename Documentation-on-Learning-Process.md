@@ -129,3 +129,27 @@ root.render(<Car />);
 
 This line imports the Car function from another JavaScript file so it can be used as a component in this file. It is a good practice to store each component (function or class) in a separate JavaScript file to keep the code organized and modular.
  
+### Introduction to React Props:
+Props are arguments passed into React components through HTML attributes. `props` stands for properties.
+
+``` javascript
+function Car(props) {
+  return <h2>I am a { props.brand.model }!</h2>;
+}
+
+function Garage() {
+  const carInfo = { name: "Ford", model: "Mustang" };
+  return (
+    <>
+      <h1>Who lives in my garage?</h1>
+      <Car brand={ carInfo } />
+    </>
+  );
+}
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<Garage />);
+```
+
+The Garage function is called by React during rendering. Inside Garage, the Car component is used and passed a brand prop, which is an object containing two properties: name and model. In the Car function, only the model property of brand is used, so the final output displayed is:
+"Who lives in my garage? I am a Mustang!"

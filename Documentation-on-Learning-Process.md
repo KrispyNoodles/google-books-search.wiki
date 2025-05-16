@@ -230,7 +230,6 @@ export default function Home() {
 
 The functions are called depending on the binary attribute, isGoal is True or False. The syntax of the tenary operator is `condition ? doIfTrue : doIfFalse` which can be used instead of the if condition for this specific case.
 
-
 #### Logical `&&` Operator
 
 ``` javascript
@@ -254,4 +253,27 @@ const cars = ['Ford', 'BMW', 'Audi'];
 
 For the `&&` operator, when the first part of the equation is true, the expression after `&&` will render.
 
+### React Lists
+
+In React, you may render lists with some type of loop. The JavaScript map() array method is generally the preferred method.
+
+``` JavaScript
+function Car(props) {
+  return <li>I am a { props.brand }</li>;
+}
+
+function Garage() {
+  const cars = ['Ford', 'BMW', 'Audi'];
+  return (
+    <>
+      <h1>Who lives in my garage?</h1>
+      <ul>
+        {cars.map((brand_of_car) => <Car brand={brand_of_car} />)}
+      </ul>
+    </>
+  );
+}
+```
+
+This map function maps every car name through the Car function.
 

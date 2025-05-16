@@ -1,7 +1,7 @@
 The documentation and crash course is based off this website https://www.w3schools.com/react/default.asp
 
 Introduction to ReAct.
-ReAct is a JavaScript library for building user interfaces, single-page applications and allows users to creat reusable UI components
+ReAct is a JavaScript library for building user interfaces, single-page applications and allows users to create reusable UI components. React.js also known as ReactJS is a tool used for building components. Instead of adjusting the Document Object Model (DOM) directly, it creates a virtual DOM, where it does all the necessary manipulations before making the changes in the browser DOM.
 
 
 What is JSX?

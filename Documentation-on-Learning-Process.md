@@ -1,4 +1,4 @@
-The documentation and crash course is based off this website https://www.w3schools.com/react/default.asp
+1. The documentation and crash course is based off this website https://www.w3schools.com/react/default.asp
 
 ## Introduction to HTML:
 HTML stands for Hyper Text Markup Language, it is the standard markup language for creating Web pages. It is used to describe the structure of a web page and have elements that tell the browser how to display the content such as "this is a heading", "this is a paragraph", "this is a link" somewhat similar to the markdown and latex which are used to format text. (I guess which is why beautiful soup is a special package used to crawl through websites which are formatted in HTML or XML)
@@ -161,8 +161,31 @@ React can perform actions based on user events, such as clicking of a button, a 
 <button onClick={shoot}>Take the Shot!</button>
 ```
 
-```HTML
+```javascript
 <button onclick="shoot()">Take the Shot!</button>
 ```
 
 Both uses the shoot function, but the first one is used in javascript where the function is passed as a reference, the second one is used within raw HTML and the function is a string of code that the browser runs when the event happens.
+
+```javascript
+function Football() {
+  const shoot = (a, b) => {
+    alert(b.type);
+    /*
+    'b' represents the React event that triggered the function,
+    in this case the 'click' event
+    */
+  }
+
+  return (
+    <button onClick={(event) => shoot("Goal!", event)}>Take the shot!</button>
+  );
+}
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<Football />);
+```
+
+This runs the Football function, which triggers an alert whenever the button is clicked. The pass an argument to an event handler, an arrow function has to be used.
+
+The function call shoot("Goal!", event) matches the function definition shoot(a, b), where "Goal!" is passed as a and event as b. The alert inside the shoot function is only executed when the button is clicked.

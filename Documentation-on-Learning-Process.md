@@ -277,3 +277,44 @@ function Garage() {
 
 This map function maps every car name through the Car function. Keys allow React to keep track of elements, this allows it to know if an item is updated or removed, only then that item will be re-rendered instead of the entire list. Keys need to be unique and it is possible to use the array index as a key.
 
+### React Forms
+
+A form can be added like any other element. The forms can be adjusted to handle the data when it changes value or get submitted. In HTML, the form data is usually handled by the DOM. However, in React, the form data is handled by the components. This means that the data that is handled by the componenets is stored in the component state. This can be controlled by adding event handles in the `onChange` attribute and even using a `useState` Hook to keep track of each inputs value
+
+``` JavaScript
+import React from 'react';
+import { useState } from 'react';
+
+function MyForm() {
+  const [name, setName] = useState("");
+
+  return (
+    // div has to be used to use two different elements (form and p1)
+    <div>
+    <form>
+      <label>Enter your name:
+        <input
+          type="text" 
+          value={name}
+          onChange={(e) => setName(e.target.value)}
+        />
+      </label>
+    </form>
+    <p1>Hello {name}</p1>
+    </div>
+  )
+}  
+
+// Main page component for Next.js
+export default function Home() {
+  return (
+    <main className="p-6">
+      <MyForm />
+    </main>
+  );
+}
+```
+
+Using `setName(e.target.value)` allows the value typed into the input field to be stored in a state variable (name).
+This value can then be used and displayed immediately within the same function component, such as in a greeting message right below the input.
+

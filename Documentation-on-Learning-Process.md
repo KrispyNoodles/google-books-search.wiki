@@ -32,7 +32,7 @@ ReAct is a JavaScript library for building user interfaces, single-page applicat
 
 Another strength of React, is that it only changes what needs to be changed. It finds out what changes have been made and changes only what needs to be changed.
 
-To use React in production, you need npm which is included with Node.js.
+To use React in production, you need npm (Node Package Manager) which is included with Node.js or Next.js. npms is the default package manager for Node.js and it is used to install libraries/packages such as express (for backend), react (for frontend) and even axios (for making HTTP requests). It helps to manage project dependencies and run scripts such as starting the server or building the project.
 
 
 What is JSX?

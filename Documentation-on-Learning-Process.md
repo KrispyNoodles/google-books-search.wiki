@@ -63,7 +63,7 @@ const root = ReactDOM.createRoot(container); // Create the root
 root.render(<p>Hello</p>) //Render the paragraph inside the HTML element targeted by the root.
 ```
 
-### Introduction to React JSX:
+### React JSX:
 JSX stands for JavaScript XML. React makes it easier to write and manage HTML-like content using JSX, a syntax that lets you write HTML structures directly inside JavaScript.
 
 This allows use to write HTML-like code (JSX) in the JavaScript Logic. You can use variables, logics, and components inside your "HTML"
@@ -73,7 +73,7 @@ const name = "Joey";
 const greeting = <h1>Hello, {name}!</h1>;
 ```
 
-### Introduction to React Components:
+### React Components:
 Components are independent and reusable bits of code. They are quite similar to JavaScript functions, but work in isolation and return HTML. There are two types of React components, Class Components and Function Components. (Older React code bases uses Class components)
 
 #### Class Component
@@ -190,7 +190,7 @@ This runs the Football function, which triggers an alert whenever the button is 
 
 The function call shoot("Goal!", event) matches the function definition shoot(a, b), where "Goal!" is passed as a and event as b. The alert inside the shoot function is only executed when the button is clicked.
 
-### Introduction to React Conditionals:
+### React Conditionals:
 It is possible to conditionally render components.
 
 #### `if` and `ternary` operator
@@ -366,3 +366,57 @@ const Header = () => {
   );
 }
 ```
+
+#### CSS Stylesheet
+
+This involves saving the CSS styling in a separate file with the .css extension and importing it into the application.
+
+Within the css file:
+``` Css
+body {
+  background-color: #282c34;
+  color: white;
+  padding: 40px;
+  font-family: Sans-Serif;
+  text-align: center;
+}
+```
+
+Within the main index.js file:
+
+``` javascript
+import './App.css';
+```
+
+#### CSS Modules
+
+CSS modules are convenient for components that are placed in separate files. Create a CSS module with the `.module.css` extension, example:` my-style.module.css.`
+
+
+``` css
+.bigblue {
+  color: DodgerBlue;
+  padding: 40px;
+  font-family: Sans-Serif;
+  text-align: center;
+}
+```
+
+Import the stylesheet in your JavaScript code:
+
+``` javascript
+import styles from './my-style.module.css'; 
+
+const Car = () => {
+  return <h1 className={styles.bigblue}>Hello Car!</h1>;
+}
+
+export default Car;
+```
+
+CSS Modules are scoped while CSS stylesheets are global. This allows the customization of each component to be more specific with the styling
+
+
+
+
+

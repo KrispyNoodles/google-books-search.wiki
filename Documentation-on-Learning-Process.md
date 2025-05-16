@@ -193,7 +193,7 @@ The function call shoot("Goal!", event) matches the function definition shoot(a,
 ### Introduction to React Conditionals:
 It is possible to conditionally render components.
 
-#### `if` statement
+#### `if` and `ternary` operator
 
 ``` javascript
 import React from 'react';

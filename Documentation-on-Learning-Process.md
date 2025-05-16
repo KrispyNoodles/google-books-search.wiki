@@ -193,27 +193,65 @@ The function call shoot("Goal!", event) matches the function definition shoot(a,
 ### Introduction to React Conditionals:
 It is possible to conditionally render components.
 
-```
-// two functions which define when the Goal is missed or shot in
+#### `if` statement
+
+``` javascript
+import React from 'react';
+
+// Function components
 function MissedGoal() {
-  return <h1>MISSED!</h1>;
+  return <p>MISSED!</p>;
 }
 
 function MadeGoal() {
-  return <h1>Goal!</h1>;
+  return <h3>Goal!</h3>;
 }
 
-//main function which alternates based of the boolean expression
 function Goal(props) {
   const isGoal = props.isGoal;
+  
+  return isGoal ? <MadeGoal /> : <MissedGoal />;
+
   if (isGoal) {
-    return <MadeGoal/>;
-  }
-  return <MissedGoal/>;
+      return <MadeGoal/>;
+    }
+    return <MissedGoal/>;
 }
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(<Goal isGoal={false} />);
+// Main page component for Next.js
+export default function Home() {
+  return (
+    <main className="p-6">
+      <Goal isGoal={true} />
+    </main>
+  );
+}
 ```
+
+The functions are called depending on the binary attribute, isGoal is True or False. The syntax of the tenary operator is `condition ? doIfTrue : doIfFalse` which can be used instead of the if condition for this specific case.
+
+
+#### Logical `&&` Operator
+
+``` javascript
+function Garage(props) {
+  const cars = props.cars;
+  return (
+    <>
+      <h1>Garage</h1>
+      // condition for the statement after the && to render
+      {cars.length > 0 &&
+        <h2>
+          You have {cars.length} cars in your garage.
+        </h2>
+      }
+    </>
+  );
+}
+
+const cars = ['Ford', 'BMW', 'Audi'];
+```
+
+For the `&&` operator, when the first part of the equation is true, the expression after `&&` will render.
 
 

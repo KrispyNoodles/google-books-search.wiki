@@ -189,3 +189,31 @@ root.render(<Football />);
 This runs the Football function, which triggers an alert whenever the button is clicked. The pass an argument to an event handler, an arrow function has to be used.
 
 The function call shoot("Goal!", event) matches the function definition shoot(a, b), where "Goal!" is passed as a and event as b. The alert inside the shoot function is only executed when the button is clicked.
+
+### Introduction to React Conditionals:
+It is possible to conditionally render components.
+
+```
+// two functions which define when the Goal is missed or shot in
+function MissedGoal() {
+  return <h1>MISSED!</h1>;
+}
+
+function MadeGoal() {
+  return <h1>Goal!</h1>;
+}
+
+//main function which alternates based of the boolean expression
+function Goal(props) {
+  const isGoal = props.isGoal;
+  if (isGoal) {
+    return <MadeGoal/>;
+  }
+  return <MissedGoal/>;
+}
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<Goal isGoal={false} />);
+```
+
+

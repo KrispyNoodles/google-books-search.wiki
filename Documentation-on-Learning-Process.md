@@ -9,6 +9,14 @@ Below is a visualization of an HTML page structure:
 
 <img width="422" alt="image" src="https://github.com/user-attachments/assets/e8d41f67-43bd-4dcc-aca6-a12ba05e030b" />
 
+### Introduction to CSS:
+CSS is the language used to style an HTML document
+
+A HTML file will consist of both the HTML format containing what words are there and how they should be structured and also the CSS which affects the colors and the styles of the text.
+
+<img width="421" alt="image" src="https://github.com/user-attachments/assets/2f3fafff-c5a8-47d4-a64a-b5e3bc450374" />
+
+
 
 Introduction to ReAct.
 ReAct is a JavaScript library for building user interfaces, single-page applications and allows users to create reusable UI components. React.js also known as ReactJS is a tool used for building components. Instead of adjusting the Document Object Model (DOM) directly, it creates a virtual DOM, where it does all the necessary manipulations before making the changes in the browser DOM.

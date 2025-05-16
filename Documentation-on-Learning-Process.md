@@ -73,4 +73,31 @@ const name = "Joey";
 const greeting = <h1>Hello, {name}!</h1>;
 ```
 
+### Introduction to React Components:
+Components are independent and reusable bits of code. They are quite similar to JavaScript functions, but work in isolation and return HTML. There are two types of React components, Class Components and Function Components. (Older React code bases uses Class components)
+
+#### Class Component
+When creating a React component, the component's name MUST start with an upper case letter. The class component must also include the `extends React.Component` statement which creates an inheritance to React.Component, and gives your newly created component access to React.Component's functions. Lastly, the component requires a render() method, which returns HMTL.
+
+The example below is a Class component called `car`
+
+```javascript
+class Car extends React.Component {
+  render() {
+    return <h2>Hi, I am a Car!</h2>;
+  }
+}
+```
+
+#### Function Component
+The same can be achieved using a Function component instead. It also returns HTML, and behaves much the same as a Class component, but Function components can be written using much less code and are easier to understand.
+
+```javascript
+function Car() {
+  return <h2>Hi, I am a Car!</h2>;
+}
+```
+
+
+
  

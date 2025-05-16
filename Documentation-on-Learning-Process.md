@@ -98,6 +98,13 @@ function Car() {
 }
 ```
 
+This only declares the Car function. To display its content on the page, a render must be created, and the function must be passed to that render.
+
+```javascript
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<Car />);
+```
+
 
 
  

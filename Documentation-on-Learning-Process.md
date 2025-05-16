@@ -1,5 +1,9 @@
 The documentation and crash course is based off this website https://www.w3schools.com/react/default.asp
 
+Introduction to HTML:
+HTML stands for Hyper Text Markup Language, it is the standard markup language for creating Web pages. It is used to describe the structure of a web page and have elements that tell the browser how to display the content such as "this is a heading", "this is a paragraph", "this is a link" somewhat similar to the markdown and latex which are used to format text.
+ 
+
 Introduction to ReAct.
 ReAct is a JavaScript library for building user interfaces, single-page applications and allows users to create reusable UI components. React.js also known as ReactJS is a tool used for building components. Instead of adjusting the Document Object Model (DOM) directly, it creates a virtual DOM, where it does all the necessary manipulations before making the changes in the browser DOM.
 

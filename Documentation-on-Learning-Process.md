@@ -253,7 +253,7 @@ const cars = ['Ford', 'BMW', 'Audi'];
 
 For the `&&` operator, when the first part of the equation is true, the expression after `&&` will render.
 
-### React Lists
+### React Lists:
 
 In React, you may render lists with some type of loop. The JavaScript map() array method is generally the preferred method.
 
@@ -277,7 +277,7 @@ function Garage() {
 
 This map function maps every car name through the Car function. Keys allow React to keep track of elements, this allows it to know if an item is updated or removed, only then that item will be re-rendered instead of the entire list. Keys need to be unique and it is possible to use the array index as a key.
 
-### React Forms
+### React Forms:
 
 A form can be added like any other element. The forms can be adjusted to handle the data when it changes value or get submitted. In HTML, the form data is usually handled by the DOM. However, in React, the form data is handled by the components. This means that the data that is handled by the componenets is stored in the component state. This can be controlled by adding event handles in the `onChange` attribute and even using a `useState` Hook to keep track of each inputs value
 
@@ -318,7 +318,7 @@ export default function Home() {
 Using `setName(e.target.value)` allows the value typed into the input field to be stored in a state variable (name).
 This value can then be used and displayed immediately within the same function component, such as in a greeting message right below the input.
 
-### React Router
+### React Router:
 
 Create React Router App does not include page routing, therefore React Router is the most popular solution. Within the folder structure, to create an application with multiple page routes, within the `src` folder, there has to be another folder named `pages` with several files:
 
@@ -339,7 +339,7 @@ The index.js will act as an entry point and it's the file that gets run first wh
 ![image](https://github.com/user-attachments/assets/ff2bf03f-0831-4d30-affa-2c4b8b698f03)
 
 
-### Styling React Using CSS
+### Styling React Using CSS:
 
 There are many ways to style React with CSS, the three common ways are: Inline styling, CSS stylesheets and CSS Modules.
 

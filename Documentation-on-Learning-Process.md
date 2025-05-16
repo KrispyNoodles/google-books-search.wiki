@@ -23,6 +23,10 @@ JavaScript is the world's most popular programming language and it is used for W
 
 I guess JavaScript handles the functionality and the backend of a website. When a button changes is text base on it's interactivity with the user, this is handled by JavaScript.
 
+<img width="448" alt="image" src="https://github.com/user-attachments/assets/524d3088-5173-4afe-a202-e79b330a18e7" />
+
+It has also the ability to change the objects within.
+
 Introduction to ReAct.
 ReAct is a JavaScript library for building user interfaces, single-page applications and allows users to create reusable UI components. React.js also known as ReactJS is a tool used for building components. Instead of adjusting the Document Object Model (DOM) directly, it creates a virtual DOM, where it does all the necessary manipulations before making the changes in the browser DOM.
 

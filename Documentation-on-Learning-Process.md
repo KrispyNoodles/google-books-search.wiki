@@ -40,6 +40,9 @@ React's goal is in many ways to render HTML in a web page. The difference betwee
 #### `createRoot()` function
 The function takes in one argument, an HTML element. The purpose of the function is to define the HTML element where a React component should be displayed.
 
+#### `render()` function
+The `render()` method is then called to define the React component that should be rendered.
+
 ```html
 <!-- index.html -->
 <div id="root"></div>
@@ -55,7 +58,7 @@ import App from './App'; // Assume App is your main component
 
 const container = document.getElementById('root'); // Retrieving the HTML element
 const root = ReactDOM.createRoot(container); // Create the root
-root.render(<App />); //Render your component inside the root
+root.render(<p>Hello</p>) //Render your component inside the root
 ```
 
 What is JSX?

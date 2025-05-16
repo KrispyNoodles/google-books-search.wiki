@@ -10,7 +10,7 @@ Below is a visualization of an HTML page structure:
 <img width="422" alt="image" src="https://github.com/user-attachments/assets/e8d41f67-43bd-4dcc-aca6-a12ba05e030b" />
 
 ### Introduction to CSS:
-CSS stands for Cascading Style Sheets, it describes how HTML elements are to be displayed on screen, paper or in other media. It can control the layout of multiple web pages in once. CSS allows you to adjust the styling of HTML elements like <body>, <h1>, and <p>, so you can control the look and feel of the entire webpage in one place.
+CSS stands for Cascading Style Sheets, it describes how HTML elements are to be displayed on screen, paper or in other media. It can control the layout of multiple web pages in once. CSS allows you to adjust the styling of HTML elements like `<body>, <h1>, and <p>`, so you can control the look and feel of the entire webpage in one place.
 
 A HTML file will consist of both the HTML format containing what words are there and how they should be structured and also the CSS which affects the colors and the styles of the text.
 

@@ -132,7 +132,7 @@ This line imports the Car function from another JavaScript file so it can be use
 ### Introduction to React Props:
 Props are arguments passed into React components through HTML attributes. `props` stands for properties.
 
-``` javascript
+```javascript
 function Car(props) {
   return <h2>I am a { props.brand.model }!</h2>;
 }
@@ -155,5 +155,14 @@ The Garage function is called by React during rendering. Inside Garage, the Car 
 "Who lives in my garage? I am a Mustang!"
 
 ### Introduction to React Events:
-React can perform actions based on user events, such as clicking of a button, a user changing/ modifying any value of the elements and even hovering the mouse over. React events are always written in **camelCase syntax**:
+React can perform actions based on user events, such as clicking of a button, a user changing/ modifying any value of the elements and even hovering the mouse over. React events are always written in **camelCase syntax**: for example `onClick` and event handlers are written inside curly braces such as `onClick={shoot}`.
 
+```javascript
+<button onClick={shoot}>Take the Shot!</button>
+```
+
+```HTML
+<button onclick="shoot()">Take the Shot!</button>
+```
+
+Both uses the shoot function, but the first one is used in javascript where the function is passed as a reference, the second one is used within raw HTML and the function is a string of code that the browser runs when the event happens.

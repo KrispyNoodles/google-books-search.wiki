@@ -510,12 +510,13 @@ However, when there is an empty array used as the dependency the rendered will b
 ``` JavaScript
 useEffect(() => {
   //Runs on every render
-});
+}, []);
 ```
 
 Having the dependency not run continuously allows the Effect hook to be used meaningfully. An example of it, is to increment the counter effect whenever the button is clicked upon.
 
-![image](https://github.com/user-attachments/assets/d1257dff-c216-4b2c-b044-76e3c7ad20af)
+![image](https://github.com/user-attachments/assets/c629306b-a06f-4381-883d-e35bab0c42a6)
 
+Although `count * 2` can replace the `useEffect` hook for simple display purposes, using `useEffect` is more applicable when the calculation variable is needed elsewhere. This is because state variables like `calculation` cannot be reassigned directly after declaration and must be updated using their setter functions.
 
 

@@ -1,4 +1,4 @@
-1. The documentation and crash course is based off this website https://www.w3schools.com/react/default.asp
+The documentation and crash course is based off this [website](https://www.w3schools.com/react/default.asp).
 
 ## Introduction to HTML:
 HTML stands for Hyper Text Markup Language, it is the standard markup language for creating Web pages. It is used to describe the structure of a web page and have elements that tell the browser how to display the content such as "this is a heading", "this is a paragraph", "this is a link" somewhat similar to the markdown and latex which are used to format text. (I guess which is why beautiful soup is a special package used to crawl through websites which are formatted in HTML or XML)
@@ -415,6 +415,30 @@ export default Car;
 ```
 
 CSS Modules are scoped while CSS stylesheets are global. This allows the customization of each component to be more specific with the styling
+
+## Introduction to React Hooks
+
+React Hooks allow function components to have access to state and other React features, therefore class components are generally no longer needed. It allows users to "hook" into React features such as a state and lifecycle methods. An example of a hook is a `useState` Hook to keep track of the application state. (A state generally refers to application data or properties that needs to be tracked). 
+
+The general 3 rules for Hooks are : Hooks can only be called inside React function components, Hooks can only be called at the top level of a component and Hooks cannot be conditional. The different types of hooks and their functionalities will be covered in the further section below.
+
+### React useState Hook
+
+This hook allows us to track state in a function component. To use the `useState` Hook, we first need to `import` it into our component. The hook accepts an initial state and returns two values: The current state and a function that updates the state.
+
+``` JavaScript
+import { useState } from "react";
+
+function FavoriteColor() {
+  const [color, setColor] = useState("");
+}
+```
+
+This means that `color `is a variable that holds the current state value and the second variable, `setColor` is a function used to update the state. Lastly, the initial state is set to be an empty string by using `useState("")`
+
+`const [color, setColor] = useState("green");`
+
+This would mean then, that the variable `color` contains the string "green". The variable can be viewed by using `<h1>My favorite color is {color}</h1>`
 
 
 

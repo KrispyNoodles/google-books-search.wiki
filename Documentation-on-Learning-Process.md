@@ -493,4 +493,6 @@ function Car() {
 }
 ```
 
+The spread operator `...` can be used to retain the other properties of the object `return { ...previousState, color: "blue" }`
+
 

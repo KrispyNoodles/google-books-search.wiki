@@ -495,4 +495,22 @@ function Car() {
 
 The spread operator `...` can be used to retain the other properties of the object `return { ...previousState, color: "blue" }`
 
+### React useEffect Hook
+
+The `useEffect` Hook allows you to perform side effect in your components such as fetching data, directly updating the DOM and timers. It accepts two arguments `useEffect(<function>, <dependency>)`, the second argument is optional.
+
+When there is no dependency passed, the counter will run infinitely because it is always rendering:
+``` JavaScript
+useEffect(() => {
+  //Runs on every render
+});
+```
+
+However, when there is an empty array used as the dependency the rendered will be only counted as one:
+``` JavaScript
+useEffect(() => {
+  //Runs on every render
+});
+```
+
 

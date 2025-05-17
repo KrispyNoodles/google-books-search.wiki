@@ -513,4 +513,9 @@ useEffect(() => {
 });
 ```
 
+Having the dependency not run continuously allows the Effect hook to be used meaningfully. An example of it, is to increment the counter effect whenever the button is clicked upon.
+
+![image](https://github.com/user-attachments/assets/d1257dff-c216-4b2c-b044-76e3c7ad20af)
+
+
 

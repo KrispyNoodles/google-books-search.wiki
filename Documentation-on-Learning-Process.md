@@ -471,6 +471,26 @@ export default function Home() {
 
 The query state variable constantly changes and constantly displays whenever the text is adjusted in the search box. (The value updates dynamically as you type, because the `onChange` event triggers the `setQuery()` on every keystroke. This causes React to re-render the component immediately, and therefore seeing the updated value live, without needing to press Enter or submit a form.)
 
+The `useState` Hook can be used to keep track of strings, numbers, booleans, arrays, objects and any combination of these. A single object having multiple properties(attribute) is also possible.
 
+``` JavaScript
+function Car() {
+  const [car, setCar] = useState({
+    brand: "Ford",
+    model: "Mustang",
+    year: "1964",
+    color: "red"
+  });
+
+  return (
+    <>
+      <h1>My {car.brand}</h1>
+      <p>
+        It is a {car.color} {car.model} from {car.year}.
+      </p>
+    </>
+  )
+}
+```
 
 

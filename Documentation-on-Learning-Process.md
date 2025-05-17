@@ -440,6 +440,36 @@ This means that `color `is a variable that holds the current state value and the
 
 This would mean then, that the variable `color` contains the string "green". The variable can be viewed by using `<h1>My favorite color is {color}</h1>`
 
+``` JavaScript
+// Using Next.js to render this page on the client-side
+'use client';
+
+// Importing React's useState hook
+import { useState } from 'react';
+
+export default function Home() {
+  
+  const [query, setQuery] = useState("");
+
+ return (
+    <div>
+      <h1>Search for Books</h1>
+
+      <input
+        type="text"
+        value={query}
+        onChange={(e) => setQuery(e.target.value)}
+        placeholder="Search for books here..."
+      />
+
+      <p>You searched: {query}</p>
+    </div>
+  );
+}
+```
+![image](https://github.com/user-attachments/assets/22e4ed00-30c7-4ab8-ab6b-3b752bb8826e)
+
+The query state variable constantly changes and constantly displays whenever the text is adjusted in the search box. (The value updates dynamically as you type, because the `onChange` event triggers the `setQuery()` on every keystroke. This causes React to re-render the component immediately, and therefore seeing the updated value live, without needing to press Enter or submit a form.)
 
 
 

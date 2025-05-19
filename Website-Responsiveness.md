@@ -12,7 +12,7 @@ Building a responsive web application ensures that users have a consistent and u
 4. Select from various pre-configured devices (e.g. iPhone 12, iPad, Galaxy S8).
 5. You can also manually adjust width and height to simulate custom screen sizes.
 
-🔗 Learn more: [How to check responsive websites in Chrome (BrowserStack Guide)](https://www.browserstack.com/guide/how-to-check-responsive-websites-in-chrome)
+Learnt from: [How to check responsive websites in Chrome (BrowserStack Guide)](https://www.browserstack.com/guide/how-to-check-responsive-websites-in-chrome)
 
 ---
 

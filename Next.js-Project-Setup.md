@@ -29,7 +29,7 @@ TypeScript is a superset of JavaScript that adds type safety.
  - ✅ Yes → Adds .ts / .tsx files and type support.
  - ❌ No → Keeps the project in JavaScript (.js / .jsx).
 
-**2. 📁 Would you like to use a src/ directory?**
+**2. Would you like to use a src/ directory?**
 
 This determines whether your code files (like app, components, etc.) go inside a src/ folder.
 

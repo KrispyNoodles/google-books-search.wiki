@@ -1,5 +1,5 @@
 # Introduction
-This section discusses on the installation and the options avaialble when used `Next.js`.
+This section explains how to install and set up a Next.js project using `npx create-next-app`, along with a breakdown of the key configuration options available during the initialization process.
 
 ## Installing the Tools
 
@@ -57,5 +57,17 @@ Tailwind CSS is a utility-first CSS framework for building custom UIs quickly.
 - ✅ Yes → Installs and configures Tailwind automatically
 - ❌ No → You’ll need to use raw CSS or your own framework
 
-# Settings used for this project
+## Settings used for this project
 <img width="542" alt="installation" src="https://github.com/user-attachments/assets/7ae1446c-8422-44c9-80b3-393ba5868556" />
+
+Once your Next.js project has been initialized, you can:
+
+- Start the development server using:
+
+```bash 
+npm run dev
+```
+
+Open your browser and navigate to http://localhost:3000 to see your running app.
+
+From here, you can begin building your pages in the app/ directory, create reusable components, and integrate APIs such as the Google Books API.

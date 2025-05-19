@@ -1,6 +1,6 @@
 # Introduction: Responsiveness Across Screen Sizes
 
-Building a responsive web application ensures that users have a consistent and usable experience across different devices — including desktops, tablets, and smartphones. This section covers how to **test responsiveness in your browser** and what tools you can use to validate layout and behavior.
+Building a responsive web application ensures that users have a consistent and usable experience across different devices — including desktops, tablets, and smartphones. This section covers how the **test responsiveness** was tested.
 
 ---
 

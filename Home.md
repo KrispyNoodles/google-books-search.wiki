@@ -9,13 +9,6 @@ node -v
 npm -v
 ```
 
-# yaml file to create the env
-conda env create -f environment.yml
-conda activate google-books-search
-
-# setting for creating the file
-<img width="542" alt="installation" src="https://github.com/user-attachments/assets/7ae1446c-8422-44c9-80b3-393ba5868556" />
-
 # 🛠️ Next.js Project Setup — Option Guide
 
 When you run:
@@ -67,3 +60,6 @@ Tailwind CSS is a utility-first CSS framework for building custom UIs quickly.
 - ❌ No → You’ll need to use raw CSS or your own framework
 
 **Recommendation:** ✅ Yes — highly recommended for modern UI development
+
+# Settings used for this project
+<img width="542" alt="installation" src="https://github.com/user-attachments/assets/7ae1446c-8422-44c9-80b3-393ba5868556" />

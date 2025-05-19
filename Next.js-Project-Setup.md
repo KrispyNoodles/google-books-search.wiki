@@ -71,4 +71,4 @@ npm run dev
 
 Open your browser and navigate to http://localhost:3000 to see your running app.
 
-From here, you can begin building your pages in the app/ directory, create reusable components, and integrate APIs such as the Google Books API.
+From here, you can begin building your pages in the `app/` directory, create reusable components, and integrate APIs.

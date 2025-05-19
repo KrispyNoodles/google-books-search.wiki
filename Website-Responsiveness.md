@@ -16,22 +16,9 @@ Learnt from: [How to check responsive websites in Chrome (BrowserStack Guide)](h
 
 ---
 
-## Example Screenshot
-
-<img width="1280" alt="image" src="https://github.com/user-attachments/assets/d38e9334-ce66-47b5-98a9-0d5ca6e0c977" />
-
-The screenshot above shows the responsive view mode in Chrome DevTools, where different screen sizes can be simulated quickly during development.
-
----
-
 ## Video Demonstration
 
-You can also include a short screen recording to demonstrate:
-- Switching between mobile and tablet views
-- How layout adjusts dynamically
-- How search input and results behave on smaller screens
-
-> This helps showcase the **mobile-first approach** and highlights that your layout scales well across devices.
+![2025-05-1921-33-23-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/60c2ef28-9979-4bb4-b72e-9f2f859733e1)
 
 ---
 

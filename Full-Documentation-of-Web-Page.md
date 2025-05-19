@@ -1,1 +1,0 @@
-this is the full documentation of the web page

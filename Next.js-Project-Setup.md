@@ -12,7 +12,7 @@ node -v
 npm -v
 ```
 
-## 🛠️ Next.js Project Setup — Option Guide
+## Next.js Project Setup — Option Guide
 
 When you run:
 

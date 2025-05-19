@@ -1,4 +1,7 @@
-### Installing the Tools
+# Introduction
+This section discusses on the installation and the options avaialble when used `Next.js`.
+
+# Installing the Tools
 
 Go to this [link](https://nodejs.org/en) and install the LTS Version.
 
